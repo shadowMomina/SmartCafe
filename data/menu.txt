@@ -1,0 +1,3 @@
+Coffee,350,Drinks
+Burger,700,Fast Food
+Cake,500,Desserts
