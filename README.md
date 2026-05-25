@@ -1,8 +1,8 @@
 
 # ☕ Smart Cafe Ordering System
-
+Smart Cafe Ordering System (C++ OOP Project)
 ## 📘 Project Overview
-
+This system simulates a real cafe with menu, ordering, billing and file handling.
 The Smart Cafe Ordering System is a console-based C++ application developed for the Software Construction and Development Lab Mid Exam.
 
 This project simulates a semi-realistic cafe management system where customers can place orders and staff can manage menu items. The system demonstrates core Object-Oriented Programming (OOP) concepts including inheritance, composition, modular programming, exception handling, and file handling.
