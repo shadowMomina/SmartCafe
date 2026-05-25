@@ -3,6 +3,11 @@ Features:
 - Order System
 - Billing System
 - File Handling
+OOP Concepts Used:
+- Inheritance
+- Encapsulation
+- Composition
+- Abstraction
 # ☕ Smart Cafe Ordering System
 Smart Cafe Ordering System (C++ OOP Project)
 ## 📘 Project Overview
