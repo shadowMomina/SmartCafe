@@ -13,6 +13,7 @@ SmartCafe/
 src/
 include/
 data/
+Git was used for version control with multiple branches and commits.
 # ☕ Smart Cafe Ordering System
 Smart Cafe Ordering System (C++ OOP Project)
 ## 📘 Project Overview
