@@ -1,4 +1,8 @@
-
+Features:
+- Menu Management
+- Order System
+- Billing System
+- File Handling
 # ☕ Smart Cafe Ordering System
 Smart Cafe Ordering System (C++ OOP Project)
 ## 📘 Project Overview
