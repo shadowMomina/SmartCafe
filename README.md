@@ -8,6 +8,11 @@ OOP Concepts Used:
 - Encapsulation
 - Composition
 - Abstraction
+Project Structure:
+SmartCafe/
+src/
+include/
+data/
 # ☕ Smart Cafe Ordering System
 Smart Cafe Ordering System (C++ OOP Project)
 ## 📘 Project Overview
