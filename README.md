@@ -15,6 +15,8 @@ include/
 data/
 Git was used for version control with multiple branches and commits.
 Prepared for viva questions including OOP, file handling and Git.
+Screenshots:
+(Add program output screenshots here)
 # ☕ Smart Cafe Ordering System
 Smart Cafe Ordering System (C++ OOP Project)
 ## 📘 Project Overview
